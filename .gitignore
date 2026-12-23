@@ -1,0 +1,5 @@
+# as tabelas da base ficam fora do git; as impressões digitais estão em 1_base/v1/MANIFESTO.json
+*.parquet
+__pycache__/
+.pytest_cache/
+.venv/
