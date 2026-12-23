@@ -1,0 +1,214 @@
+{
+ "base": "v1",
+ "eventos": 152,
+ "lugares": 89,
+ "confianca": 99.5,
+ "todos": {
+  "nota": {
+   "cinco": 0.8363,
+   "tres": 0.8363,
+   "H0 e H100": 0.8288,
+   "H0": 0.7746,
+   "declive": 0.7539,
+   "area_canal": 0.633,
+   "distancia": 0.7274,
+   "H100": 0.8203
+  },
+  "cinco-H100": {
+   "unidades": 89,
+   "media": 0.016,
+   "ic": [
+    0.0023,
+    0.0328
+   ]
+  },
+  "cinco-tres": {
+   "unidades": 89,
+   "media": 0.0,
+   "ic": [
+    -0.0024,
+    0.003
+   ]
+  },
+  "tres-H100": {
+   "unidades": 89,
+   "media": 0.016,
+   "ic": [
+    0.0025,
+    0.0311
+   ]
+  },
+  "falta que cada parte faz nas cinco": {
+   "H0": {
+    "unidades": 89,
+    "media": 0.0039,
+    "ic": [
+     -0.0014,
+     0.0102
+    ]
+   },
+   "declive": {
+    "unidades": 89,
+    "media": 0.0007,
+    "ic": [
+     -0.0014,
+     0.0032
+    ]
+   },
+   "area_canal": {
+    "unidades": 89,
+    "media": -0.0004,
+    "ic": [
+     -0.0021,
+     0.0012
+    ]
+   },
+   "distancia": {
+    "unidades": 89,
+    "media": 0.0063,
+    "ic": [
+     0.0028,
+     0.0103
+    ]
+   },
+   "H100": {
+    "unidades": 89,
+    "media": 0.0213,
+    "ic": [
+     0.0088,
+     0.0346
+    ]
+   }
+  },
+  "falta que cada parte faz nas tres": {
+   "H0": {
+    "unidades": 89,
+    "media": 0.0081,
+    "ic": [
+     -0.0012,
+     0.0221
+    ]
+   },
+   "distancia": {
+    "unidades": 89,
+    "media": 0.0074,
+    "ic": [
+     0.0019,
+     0.0134
+    ]
+   },
+   "H100": {
+    "unidades": 89,
+    "media": 0.0258,
+    "ic": [
+     0.0109,
+     0.0402
+    ]
+   }
+  }
+ },
+ "vizinhos": {
+  "nota": {
+   "cinco": 0.7537,
+   "tres": 0.7512,
+   "H0 e H100": 0.7575,
+   "H0": 0.7235,
+   "declive": 0.6592,
+   "area_canal": 0.5971,
+   "distancia": 0.6736,
+   "H100": 0.7487
+  },
+  "cinco-H100": {
+   "unidades": 82,
+   "media": 0.005,
+   "ic": [
+    -0.0145,
+    0.0267
+   ]
+  },
+  "cinco-tres": {
+   "unidades": 82,
+   "media": 0.0025,
+   "ic": [
+    -0.0105,
+    0.0155
+   ]
+  },
+  "tres-H100": {
+   "unidades": 82,
+   "media": 0.0024,
+   "ic": [
+    -0.0191,
+    0.0271
+   ]
+  },
+  "falta que cada parte faz nas cinco": {
+   "H0": {
+    "unidades": 82,
+    "media": 0.005,
+    "ic": [
+     -0.0037,
+     0.0152
+    ]
+   },
+   "declive": {
+    "unidades": 82,
+    "media": -0.0005,
+    "ic": [
+     -0.0073,
+     0.0045
+    ]
+   },
+   "area_canal": {
+    "unidades": 82,
+    "media": -0.0002,
+    "ic": [
+     -0.0123,
+     0.0116
+    ]
+   },
+   "distancia": {
+    "unidades": 82,
+    "media": 0.0073,
+    "ic": [
+     -0.0022,
+     0.0159
+    ]
+   },
+   "H100": {
+    "unidades": 82,
+    "media": 0.0163,
+    "ic": [
+     0.0063,
+     0.0271
+    ]
+   }
+  },
+  "falta que cada parte faz nas tres": {
+   "H0": {
+    "unidades": 82,
+    "media": 0.0078,
+    "ic": [
+     -0.0007,
+     0.0196
+    ]
+   },
+   "distancia": {
+    "unidades": 82,
+    "media": -0.0063,
+    "ic": [
+     -0.0232,
+     0.0103
+    ]
+   },
+   "H100": {
+    "unidades": 82,
+    "media": 0.0207,
+    "ic": [
+     0.0097,
+     0.0338
+    ]
+   }
+  }
+ }
+}

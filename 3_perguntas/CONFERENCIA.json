@@ -1,0 +1,24 @@
+{
+ "P02 SGB_fluvial": {
+  "comunidades": 509,
+  "maior_diferenca": 0.0
+ },
+ "P02 SGB_enxurrada": {
+  "comunidades": 82,
+  "maior_diferenca": 0.0
+ },
+ "P02 SP_fluvial": {
+  "comunidades": 197,
+  "maior_diferenca": 0.0
+ },
+ "P03 todos": {
+  "eventos": 152,
+  "notas_comparadas": 2280,
+  "maior_diferenca": 0.0003877659832290936
+ },
+ "P03 vizinhos": {
+  "eventos": 131,
+  "notas_comparadas": 1965,
+  "maior_diferenca": 0.0
+ }
+}

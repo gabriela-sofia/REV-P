@@ -1,0 +1,160 @@
+{
+ "base": "v1",
+ "formula": "formula_1",
+ "SGB_fluvial": {
+  "comunidades": 509,
+  "confianca": 98.3,
+  "formula_1": {
+   "unidades": 73,
+   "media": 0.6904,
+   "ic": [
+    0.6294,
+    0.7455
+   ]
+  },
+  "corrego": {
+   "unidades": 73,
+   "media": 0.6927,
+   "ic": [
+    0.6331,
+    0.7438
+   ]
+  },
+  "rio": {
+   "unidades": 73,
+   "media": 0.6825,
+   "ic": [
+    0.626,
+    0.7397
+   ]
+  },
+  "corrego-rio": {
+   "unidades": 73,
+   "media": 0.0101,
+   "ic": [
+    -0.0128,
+    0.0369
+   ]
+  },
+  "formula_1-rio": {
+   "unidades": 73,
+   "media": 0.0079,
+   "ic": [
+    -0.0098,
+    0.0261
+   ]
+  },
+  "formula_1-corrego": {
+   "unidades": 73,
+   "media": -0.0023,
+   "ic": [
+    -0.0178,
+    0.0115
+   ]
+  }
+ },
+ "SGB_enxurrada": {
+  "comunidades": 82,
+  "confianca": 95,
+  "formula_1": {
+   "unidades": 29,
+   "media": 0.6455,
+   "ic": [
+    0.5717,
+    0.7101
+   ]
+  },
+  "corrego": {
+   "unidades": 29,
+   "media": 0.6528,
+   "ic": [
+    0.5788,
+    0.7172
+   ]
+  },
+  "rio": {
+   "unidades": 29,
+   "media": 0.6111,
+   "ic": [
+    0.538,
+    0.6773
+   ]
+  },
+  "corrego-rio": {
+   "unidades": 29,
+   "media": 0.0417,
+   "ic": [
+    -0.0144,
+    0.1101
+   ]
+  },
+  "formula_1-rio": {
+   "unidades": 29,
+   "media": 0.0344,
+   "ic": [
+    -0.0102,
+    0.0841
+   ]
+  },
+  "formula_1-corrego": {
+   "unidades": 29,
+   "media": -0.0073,
+   "ic": [
+    -0.0354,
+    0.0122
+   ]
+  }
+ },
+ "SP_fluvial": {
+  "comunidades": 197,
+  "confianca": 95,
+  "formula_1": {
+   "unidades": 197,
+   "media": 0.7762,
+   "ic": [
+    0.7511,
+    0.7999
+   ]
+  },
+  "corrego": {
+   "unidades": 197,
+   "media": 0.7769,
+   "ic": [
+    0.7526,
+    0.7997
+   ]
+  },
+  "rio": {
+   "unidades": 197,
+   "media": 0.7261,
+   "ic": [
+    0.6998,
+    0.752
+   ]
+  },
+  "corrego-rio": {
+   "unidades": 197,
+   "media": 0.0508,
+   "ic": [
+    0.0298,
+    0.07
+   ]
+  },
+  "formula_1-rio": {
+   "unidades": 197,
+   "media": 0.05,
+   "ic": [
+    0.0318,
+    0.0668
+   ]
+  },
+  "formula_1-corrego": {
+   "unidades": 197,
+   "media": -0.0007,
+   "ic": [
+    -0.0083,
+    0.0068
+   ]
+  }
+ }
+}
