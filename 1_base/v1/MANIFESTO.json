@@ -1,0 +1,218 @@
+{
+ "base": "v1",
+ "montada_em_utc": "2026-12-23T17:30:17+00:00",
+ "commit_de_origem": "722a0910161c48291085196e5259f2796e500e51",
+ "codigo_sha256": "ccb948b05e90715ca43c62b3021a536595e343fa7b7aeaea093cbb478d15ea32",
+ "tabelas": {
+  "fcu_celulas": {
+   "linhas": 2268080,
+   "colunas": [
+    "bloco",
+    "linha",
+    "coluna",
+    "CD_FCU",
+    "lat",
+    "lon",
+    "H0",
+    "declive",
+    "area_canal",
+    "distancia",
+    "H100",
+    "altura_cota_zero",
+    "altura_referencia",
+    "referencia",
+    "respondida",
+    "motivo"
+   ],
+   "bytes": 66152333,
+   "sha256": "b29bbbf17860be0a38ec7918877e59c2a035227c44ef1532acd972d88581dc40",
+   "fontes": [
+    "490 arquivos em local_runs/fcu-nacional-20261223/execucao/blocos/"
+   ],
+   "sha256_das_fontes": "39308dac9ce89df39eeba6c8017ee42b0ed51c01d7425fbc13981d416a563f30"
+  },
+  "fcu_cadastro": {
+   "linhas": 12348,
+   "colunas": [
+    "CD_FCU",
+    "NM_FCU",
+    "UF",
+    "NM_UF",
+    "CD_MUN",
+    "NM_MUN",
+    "municipios",
+    "setores",
+    "pessoas",
+    "dom_ocupados",
+    "area_km2",
+    "NM_CONCURB",
+    "blocos",
+    "lista_blocos",
+    "centros",
+    "respondidas",
+    "pela_cota_zero",
+    "aus_caminho_sem_canal_100km2",
+    "aus_caminho_sem_canal_local",
+    "aus_sem_canal_10km2",
+    "aus_na_cota_zero",
+    "aus_abaixo_da_cota_zero",
+    "aus_sem_dado_FABDEM",
+    "aus_hidrografia_ambigua",
+    "aus_outro_atributo",
+    "estado_cobertura",
+    "estado_geometria",
+    "proporcao_de_centros_respondidos"
+   ],
+   "bytes": 413135,
+   "sha256": "5cf05559b4daaa39de324da7758b7ab39d66b736703f7e0ebaaa49c15eae25ce",
+   "fontes": [
+    "local_runs/fcu-nacional-20261223/execucao/FCUS_NACIONAIS.parquet"
+   ],
+   "sha256_das_fontes": "42125b4b205170d8f7e5167556752fba370eb49802300a9191c419b9ecfa063a"
+  },
+  "fcu_poligonos": {
+   "linhas": 12348,
+   "colunas": [
+    "CD_FCU",
+    "geometry"
+   ],
+   "bytes": 9488941,
+   "sha256": "618b8cb5ac2165ce936869adecfbf50252c30664f57b6cc5b6620b90a3891d3c",
+   "fontes": [
+    "local_runs/fcu-nacional-20261223/preparo/geometrias_nacionais.parquet"
+   ],
+   "sha256_das_fontes": "c2f865d2fcdb8c1fd561391992f4b3bf3121fba25b185152b53b3e3d58cd18be"
+  },
+  "fcu_agua": {
+   "linhas": 83917,
+   "colunas": [
+    "ponto_id",
+    "coorte",
+    "CD_FCU",
+    "episodio",
+    "lat",
+    "lon",
+    "observado",
+    "agua_vista",
+    "H0",
+    "declive",
+    "area_canal",
+    "distancia",
+    "H100",
+    "altura_cota_zero",
+    "altura_referencia",
+    "referencia"
+   ],
+   "bytes": 4788893,
+   "sha256": "5249f68df566c28fef66fd7008dfa385d82db94b9688708add5e0afb9dbec24a",
+   "fontes": [
+    "local_runs/evo01-20261223/terreno/S03W060.parquet",
+    "local_runs/evo01-20261223/terreno/S03W061.parquet",
+    "local_runs/evo01-20261223/terreno/S04W060.parquet",
+    "local_runs/evo01-20261223/terreno/S04W061.parquet",
+    "local_runs/evo01-20261223/terreno/S08W035.parquet",
+    "local_runs/evo01-20261223/terreno/S08W036.parquet",
+    "local_runs/evo01-20261223/terreno/S09W035.parquet",
+    "local_runs/evo01-20261223/terreno/S09W036.parquet",
+    "local_runs/evo01-20261223/terreno/S26W049.parquet",
+    "local_runs/evo01-20261223/terreno/S26W050.parquet",
+    "local_runs/evo01-20261223/terreno/S30W051.parquet",
+    "local_runs/evo01-20261223/terreno/S30W052.parquet",
+    "local_runs/evo01-20261223/terreno/S31W052.parquet",
+    "local_runs/f5-fcu-atributos-20261216/pontos_fcu.parquet"
+   ],
+   "sha256_das_fontes": "4cb79cbf9ab4a285427a062c9a4a33ffbedeaf369f0551901f8fc582c82dc97c"
+  },
+  "fcu_setores": {
+   "linhas": 785574,
+   "colunas": [
+    "ponto_id",
+    "CD_FCU",
+    "respondida",
+    "fluvial",
+    "enxurrada",
+    "alagamento",
+    "massa",
+    "misto",
+    "algum",
+    "fonte",
+    "UF",
+    "NM_MUN"
+   ],
+   "bytes": 1408799,
+   "sha256": "7f3d1d3a5b608511056d0e4fa67f65e8b65a37724100435115c0c0f9c64864e4",
+   "fontes": [
+    "local_runs/investigacao-nacional-fcus/setores_celulas.parquet"
+   ],
+   "sha256_das_fontes": "4b944a1670aa1ec1b16e9cf5e8b0217056ad37aa0aabf77dc6132f99786403b3"
+  },
+  "treino": {
+   "linhas": 88138,
+   "colunas": [
+    "ponto_id",
+    "evento",
+    "grupo",
+    "bloco",
+    "fonte",
+    "classe",
+    "lat",
+    "lon",
+    "H0",
+    "declive",
+    "area_canal",
+    "distancia",
+    "H100",
+    "altura_cota_zero",
+    "altura_referencia",
+    "referencia",
+    "construido_frac"
+   ],
+   "bytes": 5374510,
+   "sha256": "f9b158eaf0c0b9528c53cb11b8e52fecf0b89c5d79b12d448dc69cdf06d1a19e",
+   "fontes": [
+    "464 arquivos em local_runs/desenvolvimento-z-20261218/vetores_z07/contexto/"
+   ],
+   "sha256_das_fontes": "24dd4c33b69ef49996ff072f3a53fa02de738ba2936f76846c51190867e910a0"
+  },
+  "agua_e_setores": {
+   "linhas": 208568,
+   "colunas": [
+    "base",
+    "rotulo",
+    "evento",
+    "grupo",
+    "classe",
+    "lat",
+    "lon",
+    "H0",
+    "declive",
+    "area_canal",
+    "distancia",
+    "H100",
+    "cobertura",
+    "escore_f5_antiga"
+   ],
+   "bytes": 10735422,
+   "sha256": "44bd7bfd7ba6377ef4d0cde3de06574563d75c6fa46f52038e7dda589a3b56d7",
+   "fontes": [
+    "local_runs/fisica-gfi/fase4/modelos.pkl",
+    "local_runs/fisica-gfi/fase4/mt12_canal_de_referencia.parquet",
+    "local_runs/fisica-urbana/r02_sp_distancia/atributos.parquet",
+    "local_runs/fisica-urbana/r06_sgb_nacional/atributos_ondaA.parquet",
+    "local_runs/fisica-urbana/r06_sgb_nacional/atributos_ondaB.parquet",
+    "local_runs/fisica-urbana/r10_sgb_reserva_externa/atributos_ondaC.parquet",
+    "local_runs/fisica-urbana/r11_ufrgs_rs2024/atributos.parquet",
+    "local_runs/mt12-replicacao-externa/v1/avaliacao/predicoes.parquet",
+    "local_runs/testes-fortes/v1/t2_confirmatorio_gdacs/execucao/predicoes.parquet",
+    "local_runs/validacao-global/vg01_worldfloods/atributos_A.parquet",
+    "local_runs/validacao-global/vg01_worldfloods/atributos_B.parquet",
+    "local_runs/validacao-global/vg01_worldfloods/atributos_D.parquet",
+    "local_runs/validacao-global/vg01_worldfloods/escores_A.parquet",
+    "local_runs/validacao-global/vg01_worldfloods/escores_B.parquet",
+    "local_runs/validacao-global/vg01_worldfloods/escores_D.parquet",
+    "local_runs/validacao-global/vg04_kurosiwo/atributos_E.parquet"
+   ],
+   "sha256_das_fontes": "a20a419e97f378a5c66a4bfd6b6b7287c384c6f9ca58e3792efbbe3b7ea57a16"
+  }
+ }
+}

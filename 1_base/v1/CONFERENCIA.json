@@ -1,0 +1,81 @@
+{
+ "quando_utc": "2026-12-23T17:30:21+00:00",
+ "o_que": "maior diferença absoluta entre a estrutura nova e o resultado gravado pelo código antigo",
+ "fcu_nacional": {
+  "celulas": 2268080,
+  "respondidas": 2221697,
+  "comunidades": 12347,
+  "diferenca": 0.0,
+  "sem_valor_entre_as_respondidas": 0,
+  "mudam_de_lado_do_corte": 0
+ },
+ "avaliacao_sem_o_territorio": {
+  "pontos": 88138,
+  "territorios": 27,
+  "diferenca": 8.210010449261063e-10
+ },
+ "provas_ja_feitas": {
+  "MT12": {
+   "pontos": 70333,
+   "diferenca_nas_medidas": 0.0,
+   "rotulos_iguais": true,
+   "auc_H100": 0.7999
+  },
+  "T2_Brasil": {
+   "pontos": 58025,
+   "diferenca_nas_medidas": 0.0,
+   "rotulos_iguais": true,
+   "auc_H100": 0.7558
+  },
+  "WorldFloods": {
+   "pontos": 25722,
+   "diferenca_nas_medidas": 0.0,
+   "rotulos_iguais": true,
+   "auc_H100": 0.8517
+  },
+  "KuroSiwo": {
+   "pontos": 4009,
+   "diferenca_nas_medidas": 0.0,
+   "rotulos_iguais": true,
+   "auc_H100": 0.8414
+  },
+  "SGB_AB": {
+   "pontos": 9005,
+   "diferenca_nas_medidas": 0.0,
+   "rotulos_iguais": true,
+   "auc_H100": 0.8046
+  },
+  "SGB_C": {
+   "pontos": 2404,
+   "diferenca_nas_medidas": 0.0,
+   "rotulos_iguais": true,
+   "auc_H100": 0.8223
+  },
+  "RS2024_construido": {
+   "pontos": 18864,
+   "diferenca_nas_medidas": 0.0,
+   "rotulos_iguais": true,
+   "auc_H100": 0.9576
+  },
+  "SP_chamados": {
+   "pontos": 20206,
+   "diferenca_nas_medidas": 0.0,
+   "rotulos_iguais": true,
+   "auc_H100": 0.6465
+  }
+ },
+ "nf01": {
+  "SGB_fluvial": {
+   "comunidades": 509,
+   "diferenca": 1.1102230246251565e-16
+  },
+  "SGB_enxurrada": {
+   "comunidades": 82,
+   "diferenca": 1.1102230246251565e-16
+  },
+  "SP_fluvial": {
+   "comunidades": 197,
+   "diferenca": 1.1102230246251565e-16
+  }
+ }
+}
