@@ -1,0 +1,32 @@
+{
+ "versao": "candidata_2",
+ "nome_antigo": null,
+ "base": "v1",
+ "estado": "candidata; não usar em resposta ao público",
+ "partes": [
+  "H0",
+  "distancia",
+  "H100"
+ ],
+ "peso": [
+  -0.7554248288229404,
+  -0.3926350081341103,
+  -0.7604530243873583
+ ],
+ "media": [
+  1.1414146290676965,
+  6.155849107192369,
+  2.0783661556001944
+ ],
+ "desvio": [
+  1.2683688154541903,
+  1.5806249763765219,
+  1.6090191827717815
+ ],
+ "corte": 0.3595662266887353,
+ "pontos": 88138,
+ "linhas_que_ensinam": 36021,
+ "eventos": 56,
+ "grupos": 38,
+ "receita_do_terreno_sha256": "9da64c9c01a2f2ce4fc92f8462caa86ee58e577a030c2009028aace81bd94ffa"
+}
